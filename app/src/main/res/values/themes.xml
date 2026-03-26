@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme: Soft Luxury Travel -->
+    <style name="Theme.AuraTranslate" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <!-- Toolbar -->
+    <style name="AuraToolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/toolbar_bg</item>
+        <item name="titleTextColor">@color/toolbar_text</item>
+        <item name="subtitleTextColor">@color/toolbar_subtitle</item>
+    </style>
+
+    <!-- Language chip -->
+    <style name="LanguageChip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/surface</item>
+        <item name="chipStrokeColor">@color/primary</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipMinHeight">@dimen/language_chip_height</item>
+    </style>
+
+    <!-- PTT Button -->
+    <style name="PttButton">
+        <item name="android:background">@drawable/bg_ptt_button</item>
+        <item name="android:textColor">@color/toolbar_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Bubble text -->
+    <style name="BubbleText" parent="">
+        <item name="android:textSize">@dimen/text_original</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+
+    <style name="BubbleText.Original">
+        <item name="android:textSize">@dimen/text_original</item>
+        <item name="android:textColor">@color/bubble_self_text</item>
+    </style>
+
+    <style name="BubbleText.Translation" parent="BubbleText">
+        <item name="android:textSize">@dimen/text_translation</item>
+        <item name="android:textColor">@color/translation_self</item>
+    </style>
+
+    <style name="BubbleText.Translation.Other" parent="BubbleText.Translation">
+        <item name="android:textSize">@dimen/text_translation_other</item>
+        <item name="android:textColor">@color/bubble_other_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- BottomSheet Dialog Theme -->
+    <style name="AuraBottomSheetDialogTheme" parent="Theme.MaterialComponents.DayNight.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/AuraBottomSheet</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/background</item>
+    </style>
+
+    <style name="AuraBottomSheet" parent="Widget.MaterialComponents.BottomSheet">
+        <item name="backgroundTint">@color/surface</item>
+        <item name="shapeAppearance">@style/AuraBottomSheetShape</item>
+    </style>
+
+    <style name="AuraBottomSheetShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- 语言选择按钮样式 -->
+    <style name="LanguageSelectorButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">20dp</item>
+        <item name="strokeColor">@color/primary_light</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/toolbar_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="iconTint">@color/primary_light</item>
+        <item name="rippleColor">@color/primary_light</item>
+    </style>
+
+    <!-- 模型管理按钮 -->
+    <style name="ModelManagerButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/primary_light</item>
+        <item name="android:textSize">12sp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="rippleColor">@color/primary_light</item>
+    </style>
+
+    <!-- 发送按钮 -->
+    <style name="SendButton" parent="">
+        <item name="android:background">@drawable/bg_send_button</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+
+</resources>

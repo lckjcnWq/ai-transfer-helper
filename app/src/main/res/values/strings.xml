@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura 翻译</string>
+
+    <!-- 主界面 -->
+    <string name="ptt_hint">按住说话</string>
+    <string name="ptt_recording">正在说话…</string>
+    <string name="ptt_processing">识别中…</string>
+    <string name="input_hint">输入文字或按住说话…</string>
+
+    <!-- 顶部栏 -->
+    <string name="target_language">选择对方语言</string>
+    <string name="target_language_label">对方语言：</string>
+    <string name="btn_model_manager">模型管理</string>
+
+    <!-- 语言名称 -->
+    <string name="lang_zh">中文</string>
+    <string name="lang_en">英文</string>
+    <string name="lang_ja">日文</string>
+    <string name="lang_ko">韩文</string>
+    <string name="lang_fr">法文</string>
+    <string name="lang_de">德文</string>
+    <string name="lang_ru">俄文</string>
+    <string name="lang_es">西班牙文</string>
+    <string name="lang_it">意大利文</string>
+
+    <!-- 模型管理 -->
+    <string name="model_manager_title">模型管理</string>
+    <string name="model_downloaded">已下载</string>
+    <string name="model_available">可下载</string>
+    <string name="model_asr">语音识别（ASR）</string>
+    <string name="model_asr_desc">离线语音识别</string>
+    <string name="model_translator">翻译模型</string>
+    <string name="model_translator_desc">Opus-MT ONNX 离线翻译</string>
+    <string name="btn_download">下载</string>
+    <string name="btn_delete">删除</string>
+    <string name="btn_complete">完成</string>
+
+    <!-- 状态 -->
+    <string name="status_ready">就绪</string>
+    <string name="status_downloading">下载中…</string>
+    <string name="status_downloaded">已下载</string>
+    <string name="status_not_downloaded">未下载</string>
+
+    <!-- 错误 -->
+    <string name="error_no_permission">请授权麦克风权限</string>
+    <string name="error_model_not_found">请先下载语言模型</string>
+    <string name="error_asr_failed">未检测到声音，请重试</string>
+    <string name="error_translate_failed">翻译服务暂不可用</string>
+    <string name="error_network">网络不可用</string>
+    <string name="error_low_memory">内存不足，建议关闭部分语言模型</string>
+
+    <!-- 空态 -->
+    <string name="empty_chat">开始对话吧！\n按住下方按钮说话或输入文字</string>
+
+    <!-- 对话方向 -->
+    <string name="direction_self">self</string>
+    <string name="direction_other">other</string>
+</resources>

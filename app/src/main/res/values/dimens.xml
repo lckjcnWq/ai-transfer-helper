@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 气泡 -->
+    <dimen name="bubble_corner_radius">20dp</dimen>
+    <dimen name="bubble_corner_radius_small">6dp</dimen>
+    <dimen name="bubble_padding_horizontal">16dp</dimen>
+    <dimen name="bubble_padding_vertical">12dp</dimen>
+    <dimen name="bubble_margin_horizontal">16dp</dimen>
+    <dimen name="bubble_margin_vertical">6dp</dimen>
+    <dimen name="bubble_max_width">300dp</dimen>
+
+    <!-- 文字大小 -->
+    <dimen name="text_original">15sp</dimen>
+    <dimen name="text_translation">13sp</dimen>
+    <dimen name="text_translation_other">17sp</dimen>
+    <dimen name="text_timestamp">10sp</dimen>
+
+    <!-- PTT 按钮 -->
+    <dimen name="ptt_button_size">80dp</dimen>
+    <dimen name="ptt_button_margin_bottom">20dp</dimen>
+    <dimen name="ptt_ring_size">96dp</dimen>
+
+    <!-- 顶部栏 -->
+    <dimen name="toolbar_height">64dp</dimen>
+    <dimen name="language_chip_height">40dp</dimen>
+
+    <!-- 输入框 -->
+    <dimen name="input_bar_height">56dp</dimen>
+    <dimen name="input_bar_radius">28dp</dimen>
+
+    <!-- 语言选择 BottomSheet -->
+    <dimen name="language_item_height">56dp</dimen>
+    <dimen name="language_grid_spacing">8dp</dimen>
+
+    <!-- 模型管理 -->
+    <dimen name="model_item_height">72dp</dimen>
+    <dimen name="progress_bar_height">4dp</dimen>
+
+    <!-- 通用间距 -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- 圆角 -->
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">16dp</dimen>
+    <dimen name="radius_lg">24dp</dimen>
+    <dimen name="radius_xl">32dp</dimen>
+</resources>

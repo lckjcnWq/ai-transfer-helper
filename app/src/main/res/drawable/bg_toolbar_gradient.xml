@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 毛玻璃半透明底 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_glass" />
+        </shape>
+    </item>
+    <!-- 底部细发光边框 -->
+    <item android:top="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="0dp"
+                android:color="@color/primary" />
+            <size android:height="1dp" />
+        </shape>
+    </item>
+    <item android:gravity="bottom">
+        <shape android:shape="rectangle">
+            <solid android:color="#4CC9F020" />
+            <size android:height="1dp" />
+        </shape>
+    </item>
+</layer-list>

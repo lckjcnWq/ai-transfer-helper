@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/ptt_glow">
+    <item android:id="@android:id/mask">
+        <shape android:shape="oval">
+            <solid android:color="@color/ptt_idle" />
+        </shape>
+    </item>
+    <item>
+        <layer-list>
+            <!-- 发光琥珀金渐变 -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:startColor="@color/accent_light"
+                        android:centerColor="@color/ptt_idle"
+                        android:endColor="@color/accent_dark"
+                        android:type="radial"
+                        android:gradientRadius="60dp" />
+                </shape>
+            </item>
+            <!-- 内圈高光 -->
+            <item
+                android:top="8dp"
+                android:left="8dp"
+                android:right="40dp"
+                android:bottom="40dp">
+                <shape android:shape="oval">
+                    <solid android:color="#30FFFFFF" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

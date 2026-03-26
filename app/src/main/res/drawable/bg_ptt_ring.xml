@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外圈发光环 -->
+    <item>
+        <shape android:shape="oval">
+            <stroke
+                android:width="4dp"
+                android:color="@color/ptt_glow" />
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+    <!-- 内圈高亮环 -->
+    <item
+        android:left="6dp"
+        android:top="6dp"
+        android:right="6dp"
+        android:bottom="6dp">
+        <shape android:shape="oval">
+            <stroke
+                android:width="2dp"
+                android:color="@color/primary" />
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+</layer-list>

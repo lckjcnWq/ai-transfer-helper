@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外发光 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#304CC9F0" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <!-- 玻璃主体 -->
+    <item
+        android:left="1dp"
+        android:top="1dp"
+        android:right="1dp"
+        android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#254CC9F0" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#904CC9F0" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</layer-list>

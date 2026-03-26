@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========== Soft Luxury Travel 色彩系统 ========== -->
+    <!-- 主色：电光青蓝（Cyber Cyan） -->
+    <color name="primary">#4CC9F0</color>
+    <color name="primary_light">#72D7F5</color>
+    <color name="primary_dark">#3AA8CC</color>
+    
+    <!-- 强调色：琥珀金（Amber Gold） -->
+    <color name="accent">#F4A261</color>
+    <color name="accent_light">#F7B584</color>
+    <color name="accent_dark">#E68A45</color>
+
+    <!-- ========== 气泡（玻璃拟态 + 发光边框）========== -->
+    <color name="bubble_self_bg">#4CC9F015</color>
+    <color name="bubble_self_border">#4CC9F080</color>
+    <color name="bubble_self_glow">#4CC9F040</color>
+    <color name="bubble_self_text">#FFFFFF</color>
+    <color name="bubble_other_bg">#FFFFFF08</color>
+    <color name="bubble_other_border">#FFFFFF20</color>
+    <color name="bubble_other_text">#E8ECF5</color>
+
+    <!-- ========== 背景色系（深蓝黑太空）========== -->
+    <color name="background">#0A0E27</color>
+    <color name="surface">#1A1F3A</color>
+    <color name="chat_bg">#0F1229</color>
+    <color name="surface_glass">#1A1F3A80</color>
+
+    <!-- ========== 文字色系（高对比度）========== -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8BDD9</color>
+    <color name="text_tertiary">#7A7FA0</color>
+    <color name="text_hint">#4A4F70</color>
+
+    <!-- ========== 顶部栏 ========== -->
+    <color name="toolbar_bg">#1A1F3A</color>
+    <color name="toolbar_text">#FFFFFF</color>
+    <color name="toolbar_subtitle">#B8BDD9</color>
+
+    <!-- ========== PTT 按钮（发光琥珀金）========== -->
+    <color name="ptt_idle">#F4A261</color>
+    <color name="ptt_recording">#4CC9F0</color>
+    <color name="ptt_ring">#F4A26140</color>
+    <color name="ptt_glow">#F4A26160</color>
+
+    <!-- ========== 分割线（微妙）========== -->
+    <color name="divider">#FFFFFF10</color>
+
+    <!-- ========== 状态色（柔和）========== -->
+    <color name="status_success">#5FD96C</color>
+    <color name="status_error">#FF6B6B</color>
+    <color name="status_warning">#FFB347</color>
+
+    <!-- 渐变辅助色 -->
+    <color name="gradient_start">#4CC9F0</color>
+    <color name="gradient_end">#F4A261</color>
+    <color name="bubble_self_gradient_end">#F4A261</color>
+
+    <!-- ========== 输入栏 ========== -->
+    <color name="input_bg">#1A1F3A</color>
+    <color name="input_bar_bg">#FFFFFF20</color>
+
+    <!-- ========== 其他 ========== -->
+    <color name="shadow_light">#0D000000</color>
+    <color name="empty_icon">#4CC9F080</color>
+    <color name="translation_self">#B8BDD9</color>
+    <color name="translation_other">#7A7FA0</color>
+</resources>
